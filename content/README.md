@@ -13,6 +13,7 @@
 - [第8回 プロビットモデル](https://toyabet.github.io/econ_data_analysis_2/lab/index.html?path=session8.ipynb)
 - [第9回 ロジットモデル](https://toyabet.github.io/econ_data_analysis_2/lab/index.html?path=session9.ipynb)
 - [第10回 トービットモデル](https://toyabet.github.io/econ_data_analysis_2/lab/index.html?path=session10.ipynb)
+- [第11回 時系列データの回帰](https://toyabet.github.io/econ_data_analysis_2/lab/index.html?path=session11.ipynb)
 
 ## Notebookの使い方
 
