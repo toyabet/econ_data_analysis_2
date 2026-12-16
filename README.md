@@ -21,6 +21,7 @@
 - [第10回 トービットモデル](https://toyabet.github.io/econ_data_analysis_2/lab/index.html?path=session10.ipynb)
 - [第11回 時系列データの回帰](https://toyabet.github.io/econ_data_analysis_2/lab/index.html?path=session11.ipynb)
 - [第12回 ランダムウォークと差分、誤差の系列相関](https://toyabet.github.io/econ_data_analysis_2/lab/index.html?path=session12.ipynb)
+- [第13回 2つの年のデータと差の差](https://toyabet.github.io/econ_data_analysis_2/lab/index.html?path=session13.ipynb)
 
 ## 教材の追加
 
